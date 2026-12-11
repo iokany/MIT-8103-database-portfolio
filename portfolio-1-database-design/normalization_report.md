@@ -2,7 +2,6 @@
 **Course:** MIT 8103 Advanced Database Systems  
 **Academic Session:** 2026/2027  
 **Student Name:** Ifenna Victor Okany  
-**Student ID:** 301923302  
 
 ---
 
