@@ -6,7 +6,6 @@
 - **Course Code:** MIT 8103 - Advanced Database Systems
 - **Academic Session:** 2026/2027
 - **Student Name:** Ifenna Victor Okany
-- **Student ID:** 301923302
 - **GitHub Username:** [iokany](https://github.com/iokany)
 - **Live Portfolio Website:** [https://iokany.github.io/mit-8103-database-portfolio/](https://iokany.github.io/mit-8103-database-portfolio/)
 
