@@ -1,7 +1,7 @@
 -- ============================================================================
 -- MIT 8103 Advanced Database Systems - Portfolio 2: Query Optimisation
 -- Case Study: ApexPay Bank / Fintech Platform
--- Student Name: Ifenna Victor Okany | ID: 301923302
+-- Student Name: Ifenna Victor Okany
 -- Advanced SQL: Multi-Table Joins, CTEs, Window Functions, and Fraud Detection
 -- ============================================================================
 
