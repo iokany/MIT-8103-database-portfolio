@@ -2,7 +2,6 @@
 **Course:** MIT 8103 Advanced Database Systems  
 **Case Study:** ApexPay Bank / Fintech Platform  
 **Student Name:** Ifenna Victor Okany  
-**Student ID:** 301923302  
 
 ---
 
