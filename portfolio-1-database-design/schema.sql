@@ -2,7 +2,7 @@
 -- MIT 8103 Advanced Database Systems - Portfolio 1: Database Design
 -- Case Study: ApexPay Bank / Fintech Platform
 -- Target RDBMS: PostgreSQL 15+
--- Student Name: Ifenna Victor Okany | ID: 301923302
+-- Student Name: Ifenna Victor Okany
 -- ============================================================================
 
 DROP SCHEMA IF EXISTS audit_system CASCADE;
