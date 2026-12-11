@@ -1,7 +1,7 @@
 -- ============================================================================
 -- MIT 8103 Advanced Database Systems - Portfolio 3: Transactions & Concurrency
 -- Case Study: ApexPay Bank / Fintech Platform
--- Student Name: Ifenna Victor Okany | ID: 301923302
+-- Student Name: Ifenna Victor Okany
 -- Demonstrations: ACID Properties, Strict Row-Level Locking, SAVEPOINTS, Idempotency
 -- ============================================================================
 
